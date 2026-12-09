@@ -41,3 +41,17 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 print(X_train.shape)
 print(X_test.shape)
+
+
+3. What is Cross-Validation?
+Cross-validation is a technique used to evaluate a machine learning model by training and testing it on different portions of the dataset multiple times.
+
+Let's understand it with an example.
+
+Suppose you have 100 records.
+
+Instead of splitting them just once, we divide them into 5 equal groups.
+
+This is called 5-Fold Cross-Validation.
+
+5-Fold Cross-Validation
